@@ -62,7 +62,7 @@
 
 2. Open up windows "Services"
 
-3. find Apache Tomcat 8.3 within the list right click and select restart
+3. Find Apache Tomcat 8.3 within the list of names, right click on the name and select restart
 
 4. Open chrome and try and log into the "Aggregate Server"
 
