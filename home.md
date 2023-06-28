@@ -1,4 +1,4 @@
-Welcome to the RMB wiki!
+Welcome to the RSU wiki!
 
 [ODK](https://github.com/KellyBenham/RMB/wiki/ODK)
 
