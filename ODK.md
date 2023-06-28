@@ -2,23 +2,61 @@
 
 1. Go to ODK form location for example: 
 
-"X:\PGB\RSU\odk\forms\rmb\2023\basal_sweep_v3\v1\RMB_Basal_Sweep_v3.xlsx" 
+   X:\PGB\RSU\odk\forms\rmb\2023\basal_sweep_v3\v1\RMB_Basal_Sweep_v3.xlsx
 
 2. Open excel file and make active the choices tab at the bottom of the window, scroll till you find where all the officers are located:
 
-<img src="https://github.com/KellyBenham/RMB/assets/129026214/5bac6668-6d1f-46f0-8986-37eb856b8e21"  width="40%" height="40%">
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/5bac6668-6d1f-46f0-8986-37eb856b8e21"  width="40%" height="40%">
 
 3. Add a new line by right clicking on the row number and selecting add row:
 
-<img src="https://github.com/KellyBenham/RMB/assets/129026214/f5b9cb68-7b62-4109-9fb9-afddf939b2f5" width="40%" height="40%">
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/f5b9cb68-7b62-4109-9fb9-afddf939b2f5" width="40%" height="40%">
 
 4. Add new name following the naming convention.
 
 5. Save and exit excel.
 
 6. To convert the excel sheet to the required formats open the following online converter using chrome:
-https://getodk.org/xlsform/v1/
+  https://getodk.org/xlsform/v1/
 
-<img src="https://github.com/KellyBenham/RMB/assets/129026214/e180f166-6b7c-456c-bb69-177a636d4fc0" width="50%" height="50%">
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/e180f166-6b7c-456c-bb69-177a636d4fc0" width="50%" height="50%">
+
+7. Upload change excel sheet (.xls) to the webpage by selecting the choose file button and navigate to the location of the file and select open
+
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/6fa1d4d2-407a-4b46-810a-4957600654bb"  width="50%" height="50%">
+
+<img src="https://github.com/KellyBenham/RMB/assets/129026214/bbc1b097-880d-4e96-b43d-ec8a85da1345"  width="50%" height="50%">
+
+8. Click on the submit button
+
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/b1de58ac-9425-4dab-9b71-6589de658016"  width="30%" height="30%">
+
+9. Download the Xform (1) and the external choices csv (2)
+
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/300962c4-9cde-4942-9eab-fdc51256b9d8"  width="40%" height="40%">
+
+10. Get both the csv and html files from your downloaded folder on your C drive and replace them within the required form location
+
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/98beed18-e736-4c40-82f8-cb2182384ec2"  width="60%" height="60%">
+
+  e.g. X:\PGB\RSU\odk\forms\rmb\2023\basal_sweep_v3\v1\RMB_Basal_Sweep_v3.xlsx
+
+11. Open ODKAggregate and navigate to the Form Management Tab delete most current version of the form.
+
+12. To add the new form select “Add New Form”
+
+  <img src="https://github.com/KellyBenham/RMB/assets/129026214/8c644ddd-04a4-447c-a62d-d9b07f6d7c9a"  width="50%" height="50%">
+
+13. The xml file needs to be added to the Form Definition (xml) (1)
+
+    All other files except the xlsx file then need to be added to the Optional Media file(s) (2)
+
+   <img src="https://github.com/KellyBenham/RMB/assets/129026214/82ab1b2e-2bb1-4e7b-9fbb-0fb99b4a50b7"  width="50%" height="50%">
+
+
+***
+
+
+
 
 
