@@ -1,4 +1,4 @@
-##  **Adding New Users ODK**
+##  **Adding New Users**
 
 1. Go to ODK form location for example: 
 
