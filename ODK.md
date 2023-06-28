@@ -1,4 +1,4 @@
-##  Adding New Users ODK
+##  **Adding New Users ODK**
 
 1. Go to ODK form location for example: 
 
@@ -54,10 +54,19 @@
    <img src="https://github.com/KellyBenham/RMB/assets/129026214/82ab1b2e-2bb1-4e7b-9fbb-0fb99b4a50b7"  width="50%" height="50%">
 
 
-***
+*****
 
-## Restart Aggregate Server
+## **Restart Aggregate Server**
 
+1. Log into remote server pgb-bas 14
+
+2. Open up windows "Services"
+
+3. find Apache Tomcat 8.3 within the list right click and select restart
+
+4. Open chrome and try and log into the "Aggregate Server"
+
+*****
 
 
 
