@@ -142,7 +142,7 @@
 
 **Step 6: Resend corrected instance to ODK Aggregate**
 1. Navigate to "Send Finalised Form" within ODK Collect
-2. Make all necessary changes required
+2. Make all necessary changes
 3. Check box the edited form, and hit "Send Selected"
 4. Confirm that the edited form is displaying within ODK Aggregate
 
