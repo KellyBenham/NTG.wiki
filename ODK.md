@@ -82,7 +82,7 @@
 
 1. Open SQLite Database Editor on your mobile device - install from Play Store if required.
 
-   <img src="https://github.com/KellyBenham/NTG/assets/129026214/d5ddbdcf-86fd-4ed1-bb41-0ae0c625947b"  width="10%" height="10%">
+   <img src="https://github.com/KellyBenham/NTG/assets/129026214/d5ddbdcf-86fd-4ed1-bb41-0ae0c625947b"  width="7%" height="7%">
 
 2. To connect to the database using the SQLite Database Editor file explorer to navigate to the location where you have copied the instances.db
 3. Using the SQLite Database Editor instances table check the jrFormId and jrVersion fields for the instance(s) you with to revert.
@@ -105,10 +105,23 @@
 2. Once SQLite Database Editor has connected to the instances.db find the instances that require editing
 3. Select the observation (row) you wish to convert back to "Finalised" for editing (green highlight).
 
+  <img src="https://github.com/KellyBenham/NTG/assets/129026214/dfad07f5-c135-4ea1-911a-ab1dc3f64a0c"  width="35%" height="35%">
 
+4. Press the three dots on the top right corner of the app and select edit.
+5. Navigate to the "status" field and change "submitted" to "complete". Important: "complete" No Capitals, NO white spaces.
 
+<img src="https://github.com/KellyBenham/NTG/assets/129026214/7da55c57-8ab5-4395-8ff4-16c86179b1ac"  width="20%" height="20%">
 
+6. Save the edit
+7. Once all instances have had the status changed, plug device back into the computer if its been taken out and navigate to the location of the modified  database (instances.db) and copy the database.
+8. Navigate to the folder that the original database is stored at the following location:
+   
+   Internal storage\Android\data\org.odk.collect.android\files\projects\{unique_tag_name}\metadata\
+  
+   And then replace the database (instances.db) with the edited version.
 
+   _Note: After replacing the instances.db file it looks like it that it disappears out of the folder, however if you unplug your device and replug into the computer it will appear in the folder again_
+9. Open ODK collect, navigate to "Edit Saved Form", your instance should now be able to be edited, saved and "finalised".
 
 
 
