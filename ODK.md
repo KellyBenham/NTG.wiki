@@ -123,6 +123,17 @@
    _Note: After replacing the instances.db file it looks like it that it disappears out of the folder, however if you unplug your device and replug into the computer it will appear in the folder again_
 9. Open ODK collect, navigate to "Edit Saved Form", your instance should now be able to be edited, saved and "finalised".
 
+   **Important: Do NOT attempted to push updated instances to ODK Aggregate until the next step has been completed.**
+
+**Step 5: Request Convert instance status from submitted to completed**
+1. Email an ODK administrator a request to delete observations form ODK Aggregate.
+2. Provide a list of the instance name you want deleted (i.e. status from "submitted" to "completed").
+3. Once completed you will receive an email stating the completion of the task.
+
+**Step 6: Resend corrected instance to ODK Aggregate**
+1. Navigate to "Send Finalised Form" within ODK Collect
+2. Check box the edited form, and hit "Send Selected"
+3. Confirm that the edited form is displaying within ODK Aggregate
 
 
-
+***
