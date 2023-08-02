@@ -133,7 +133,11 @@
 
 **Step 5: Request Convert instance status from submitted to completed**
 1. Email an ODK administrator a request to delete observations form ODK Aggregate.
-2. Provide a list of the instance name you want deleted (i.e. status from "submitted" to "completed").
+2. Provide a list of the instances you want deleted. Will need to include at least the name of the property or district, the site and the start date of the survey.
+
+![tempsnip](https://github.com/KellyBenham/NTG/assets/129026214/70363f21-3cb2-4e3a-9c8b-2eca05c00812)
+
+
 3. Once completed you will receive an email stating the completion of the task.
 
 **Step 6: Resend corrected instance to ODK Aggregate**
