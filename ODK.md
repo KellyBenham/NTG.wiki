@@ -75,14 +75,19 @@
 **Step 1: Copy database to viewable/editable location on mobile device**
 1. Plug device into computer
 2. Locate database called instances.db at the following location
-Internal storage\Android\data\org.odk.collect.android\files\projects\{unique_tag_name}\metadata\instances.db
+   Internal storage\Android\data\org.odk.collect.android\files\projects\{unique_tag_name}\metadata\instances.db
 3. Copy file to \Internal storage\Documents or another folder that enables editing and viewing of the database
 
 **Step 2. Check that your device has the correct ODK form version**
 
-1. Using the SQLite Database Editor instances table check the jrFormId and jrVersion fields for the instance you with to revert.
-2. Navigate to "Delete Saved Form/Blank Form" within ODK Collect
-3. Ensure you have the corresponding form and version on your device.
+1. Open SQLite Database Editor on your mobile device - install from Play Store if required.
+
+   <img src="https://github.com/KellyBenham/NTG/assets/129026214/d5ddbdcf-86fd-4ed1-bb41-0ae0c625947b"  width="10%" height="10%">
+
+2. To connect to the database using the SQLite Database Editor file explorer to navigate to the location where you have copied the instances.db
+3. Using the SQLite Database Editor instances table check the jrFormId and jrVersion fields for the instance(s) you with to revert.
+4. Navigate to "Delete Saved Form/Blank Form" within ODK Collect
+5. Ensure you have the corresponding form and version on your device.
 * If you have the corresponding form on your device move to step 4.
 * If NOT complete step 3.
 
@@ -90,15 +95,15 @@ Internal storage\Android\data\org.odk.collect.android\files\projects\{unique_tag
 
 1. Navigate to "Get Blank Form" within ODK Collect
 2. If ODK form and version is in list, check the form and select "Get Selected"
-3. If the corresponding form is NOT displayed in the list (i.e. no longer in use), contact an ODK Aggregate administrator - DO NOT PROCEED
+3. If the corresponding form is NOT displayed in the list (i.e. no longer in use), contact an ODK Aggregate administrator - **DO NOT PROCEED**
 
 **Step 4: Convert instance status from submitted to completed**
 
 >Step 4  is completed on you mobile device.
 
-1. Open SQLite Database Editor on your mobile device - install from Play Store if required.
-2. Using the SQLite Database Editor file explorer navigate to the location where you have copied the instances.db to.
-3. Once SQLite Database Editor has connected to the instances.db find the instances that require editing.
+1. Using the SQLite Database Editor instances table
+2. Once SQLite Database Editor has connected to the instances.db find the instances that require editing
+3. Select the observation (row) you wish to convert back to "Finalised" for editing (green highlight).
 
 
 
