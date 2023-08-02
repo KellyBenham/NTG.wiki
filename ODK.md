@@ -68,6 +68,9 @@
 
 *****
 
+##  **Updating ODK instances that have already been pushed to ODK Aggregate**
+
+<span style="color:red">Ensure you have a complete backup of all ODK files from your mobile device before beginning this process. Location of ODK files once tablet is plugged into the computer: Internal storage\Android\data\org.odk.collect.android</span>
 
 
-
+<span style="color:blue">some *blue* text</span>
