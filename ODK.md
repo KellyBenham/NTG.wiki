@@ -73,14 +73,17 @@
 >Ensure you have a complete backup of all ODK files from your mobile device before beginning this process. Location of ODK files once tablet is plugged into the computer: Internal storage\Android\data\org.odk.collect.android
 
 **Step 1: Copy database to viewable/editable location on mobile device**
-
+1. Plug device into computer
+2. Locate database called instances.db at the following location
+Internal storage\Android\data\org.odk.collect.android\files\projects\86e29bcc-afab-4e4f-a330-333a3f454e6e\metadata\
+3. Copy file to \Internal storage\Documents or another folder that enables the 
 
 **Step 2: Convert instance status from submitted to completed**
 
 >Step 2  is completed on you mobile device.
 
 1. Open SQLite Database Editor on your mobile device - install from Play Store if required.
-1. Allow access permissions for SQLite Database Editor if requested.
-1. Using the SQLite Database Editor file explorer navigate to the instances.db (location: Android/data/org.odk.collect.android/files/projects/{unique_tag_name}/metadata/instances.db).
-1. Once SQLite Database Editor has connected to the instances.db select instances.
+2. Allow access permissions for SQLite Database Editor if requested.
+3. Using the SQLite Database Editor file explorer navigate to the instances.db (location: Android/data/org.odk.collect.android/files/projects/{unique_tag_name}/metadata/instances.db).
+4. Once SQLite Database Editor has connected to the instances.db select instances.
 
