@@ -70,7 +70,17 @@
 
 ##  **Updating ODK instances that have already been pushed to ODK Aggregate**
 
-<span style="color:red">Ensure you have a complete backup of all ODK files from your mobile device before beginning this process. Location of ODK files once tablet is plugged into the computer: Internal storage\Android\data\org.odk.collect.android</span>
+>Ensure you have a complete backup of all ODK files from your mobile device before beginning this process. Location of ODK files once tablet is plugged into the computer: Internal storage\Android\data\org.odk.collect.android
+
+**Step 1: Copy database to viewable/editable location on mobile device**
 
 
-<span style="color:blue">some *blue* text</span>
+**Step 2: Convert instance status from submitted to completed**
+
+>Step 2  is completed on you mobile device.
+
+1. Open SQLite Database Editor on your mobile device - install from Play Store if required.
+1. Allow access permissions for SQLite Database Editor if requested.
+1. Using the SQLite Database Editor file explorer navigate to the instances.db (location: Android/data/org.odk.collect.android/files/projects/{unique_tag_name}/metadata/instances.db).
+1. Once SQLite Database Editor has connected to the instances.db select instances.
+
