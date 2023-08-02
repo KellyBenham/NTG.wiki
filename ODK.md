@@ -113,6 +113,9 @@
 <img src="https://github.com/KellyBenham/NTG/assets/129026214/7da55c57-8ab5-4395-8ff4-16c86179b1ac"  width="20%" height="20%">
 
 6. Save the edit
+
+>These next two tasks are completed on your computer.
+
 7. Once all instances have had the status changed, plug device back into the computer if its been taken out and navigate to the location of the modified  database (instances.db) and copy the database.
 8. Navigate to the folder that the original database is stored at the following location:
    
@@ -121,6 +124,9 @@
    And then replace the database (instances.db) with the edited version.
 
    _Note: After replacing the instances.db file it looks like it that it disappears out of the folder, however if you unplug your device and replug into the computer it will appear in the folder again_
+
+>Task 9 is completed on you mobile device.
+
 9. Open ODK collect, navigate to "Edit Saved Form", your instance should now be able to be edited, saved and "finalised".
 
    <ins>**Important: Do NOT attempted to push updated instances to ODK Aggregate until the next step has been completed.**</ins>
